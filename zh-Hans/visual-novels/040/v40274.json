@@ -2,12 +2,12 @@
   "schema_version": 1,
   "id": "v40274",
   "type": "visual_novel",
-  "name": "PERIHELION",
+  "name": "DRACONID",
   "original_name": null,
   "language": "zh-Hans",
   "source_language": "en",
-  "source": "Perihelion is a visual novel about identity and coming of age. As a human living in a world of dragons, you must navigate new and old relationships alike during your last autumn as a high school student and prepare for your life to change forever.\n\n[From [url=https://fenmori.itch.io/dragongame]Itch.io[/url]]",
-  "source_sha256": "3fa1c0a91001ea8145c5d1cb6664355dbc30b52113b790172ce129c5923bfe32",
-  "translation": "《PERIHELION》是一部关于身份认同与成长的视觉小说。你是生活在龙族世界中的人类，在高中生涯的最后一个秋天里，既要处理新旧人际关系，也要为人生即将永远改变做好准备。[引自[url=https://fenmori.itch.io/dragongame]Itch.io[/url]]",
+  "source": "Draconid is a visual novel about identity and coming of age. As a human living impossibly far from home, you must make the most of your last autumn as a high school student and forge meaningful friendships with the drifting souls you meet. Your choices will determine who you follow, and whether they will succeed in their journey to figure out who they are and what they want to do in life—or whether you lose each other altogether.\n\n[From [url=https://demyurge.itch.io/dragongame]Itch.io[/url]]",
+  "source_sha256": "4a11915b859602ec435ef82a61a87d23a8c6a97cf1e000637f1b1c1f42bebd41",
+  "translation": "《DRACONID》是一部探讨身份认同与青春成长的视觉小说。身为一名流落异乡、距离故土遥不可及的人类，你必须好好把握高中生涯的最后一个秋天，与旅途中邂逅的漂泊灵魂们结下真挚深厚的羁绊。你的抉择将决定你追随谁的脚步，也将左右他们能否在这场寻觅自我与人生方向的旅途中得偿所愿——抑或与你渐行渐远，彻底失散于人海。\n\n[来源：[url=https://demyurge.itch.io/dragongame]Itch.io[/url]]",
   "vndb_url": "https://vndb.org/v40274"
 }
