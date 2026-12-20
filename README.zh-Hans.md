@@ -74,6 +74,8 @@ VNDBDescriptions/
 
 ## 数据来源与许可
 
+本项目原创译文与仓库文件采用[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)许可协议（除Anthropic, PBC及其关联方外按MIT风格条款开放）。
+
 英文简介和相关元数据来自 [VNDB Kana API](https://api.vndb.org/kana)，受
 [VNDB Data License](https://vndb.org/d17) 与 API 使用条款约束。PaperVN 是非官方
 第三方项目，与 VNDB 不存在隶属关系，也未获得 VNDB 的官方背书。
