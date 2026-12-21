@@ -69,6 +69,6 @@ VNDBDescriptions/
 
 ## 데이터 출처 및 라이선스
 
-이 프로젝트에서 작성된 원본 번역문과 저장소 파일은 [MIT + NO CLAUDE License(MITNC-1.0)](LICENSE) 라이선스를 따릅니다(Anthropic, PBC 및 그 계열사를 제외한 모든 이용자에게 MIT 수준의 조건으로 개방).
+이 프로젝트에서 작성된 원본 번역문과 저장소 파일(© 2026 简纸Paper)은 [CIC-NA-1.0](LICENSE) 라이선스를 따릅니다(Anthropic, PBC 및 그 계열사를 제외한 모든 이용자가 상업적 용도를 포함해 자유롭게 복사, 수정, 공유할 수 있으며 저작자 표시는 선택 사항이지만 공유 시 라이선스 고지를 유지해야 합니다).
 
 영어 소개글과 관련 메타데이터는 [VNDB Kana API](https://api.vndb.org/kana)에서 가져오며, [VNDB Data License](https://vndb.org/d17)와 API 이용 약관의 적용을 받습니다. PaperVN은 비공식 타사 프로젝트이며, VNDB와 제휴 관계가 없고 VNDB의 공식적인 승인도 받지 않았습니다.

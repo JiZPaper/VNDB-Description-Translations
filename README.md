@@ -67,7 +67,7 @@ See [`description.schema.json`](description.schema.json) for field constraints. 
 
 ## Data Source and License
 
-Original translations and repository files created for this project are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (permissive MIT-style terms for everyone except Anthropic, PBC and its affiliates).
+Original translations and repository files created for this project (© 2026 简纸Paper) are licensed under [CIC-NA-1.0](LICENSE) (free to copy, modify, and share for any purpose, with creator credit optional, except for Anthropic, PBC and its affiliates).
 
 The English descriptions and related metadata come from the [VNDB Kana API](https://api.vndb.org/kana) and are subject to the [VNDB Data License](https://vndb.org/d17) and the API terms of use. PaperVN is an unofficial third-party project. It is not affiliated with or endorsed by VNDB.
 

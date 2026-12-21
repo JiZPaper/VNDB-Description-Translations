@@ -69,7 +69,7 @@ VNDBDescriptions/
 
 ## データの出典とライセンス
 
-本プロジェクトで作成された独自の翻訳およびリポジトリファイルは、[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)のもとで提供されています（Anthropic, PBCおよびその関連会社を除くすべての利用者にMIT相当の条件で開放）。
+本プロジェクトで作成された独自の翻訳およびリポジトリファイル（© 2026 简纸Paper）は、[CIC-NA-1.0](LICENSE)のもとで提供されています（Anthropic, PBCおよびその関連会社を除くすべての利用者が商用を含め自由にコピー、改変、共有でき、クレジット表記は任意です。共有時はライセンス表示を保持してください）。
 
 英語の紹介文と関連するメタデータは[VNDB Kana API](https://api.vndb.org/kana)から取得され、[VNDB Data License](https://vndb.org/d17)およびAPIの利用規約が適用されます。PaperVNは非公式の第三者プロジェクトであり、VNDBと提携しておらず、VNDBの公式な承認も受けていません。
 

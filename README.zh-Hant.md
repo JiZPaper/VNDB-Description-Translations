@@ -69,7 +69,7 @@ VNDBDescriptions/
 
 ## 資料來源與授權
 
-本專案原創譯文與儲存庫檔案採用[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)授權條款（除Anthropic, PBC及其關聯方外按MIT風格條款開放）。
+本專案原創譯文與儲存庫檔案（© 2026 简纸Paper）採用[CIC-NA-1.0](LICENSE)授權條款（除Anthropic, PBC及其關聯方外，可自由拷貝、修改、商用與分享，署名選用，分享時須保留授權聲明）。
 
 英文簡介和相關中繼資料來自 [VNDB Kana API](https://api.vndb.org/kana)，並受 [VNDB Data License](https://vndb.org/d17) 與 API 使用條款規範。PaperVN 是非官方第三方專案，與 VNDB 並無關聯，也未獲得 VNDB 的官方認可。
 
